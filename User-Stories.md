@@ -35,7 +35,7 @@
 
 - As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   - While on any page of the site:
-    - I can log out of my account and be redirected to a home page.
+    - I can log out of my account and be redirected to the homepage.
       - So that I can easily log out to keep my information secure.
 
 ## Watchlists
@@ -43,7 +43,7 @@
 ### Create Watchlists
 
 - As a logged in user, I want to be able to create a new watch list.
-  - When im on my dashboard page:
+  - When I am on my dashboard page:
     - I can see on the right hand side of the page, a list of watchlists I have created.
     - I can click the + to create a new list, a modal pops up and says to enter a list name with (cancel) (create list) buttons. It also asks me to change the icon (there is a default icon).
     - Once I click create it adds it to the box on the right hand side of the page, as an empty list.
@@ -52,7 +52,7 @@
 
 - As a logged in user, I can view my lists on the right hand side of the page.
   - I can expand or contract each list individually.
-  - When I expand a list it shows the stocks and a tiny version of their summarys under the list name.
+  - When I expand a list it shows the stocks and a tiny version of their summaries under the list name.
   - When I contract each list it will hide all of this information.
   - There is also a menu button on each list that gives you the options to edit list, delete list, and move list (within the box that contains all of my lists).
 
@@ -61,15 +61,18 @@
 - As a logged in user, I can update my lists by searching for stocks.
   - I can search for a stock using the search bar in the top of page that is always present.
   - Each stock detail page has a button on the right top part of the page that says add to list
-  - When I click this button a modal opens, with all of my lists as well as a create new list button.
+  - When I click this button a modal opens, with all of my lists as well as a create new list button. - When I click this button I can add a stock to one or more watchlists.
   - If I go back to my dashboard page the menu button on each list will let me update the name and/or icon of my watchlist individually.
-  - The button changes to have a checkmark if the stock is on a watchlist I have made.
-  - To remove a stock from a watchlist I can click the same button and deselect the wathlist, and this will remove it from the watchlist.
+    - Clicking on the menu button will open a drop-down menu to choose which option I want.
+  - The button changes to have a check-mark if the stock is on a watchlist I have made.
+    - Clicking on this button again opens the same menu but will then be how I can remove a stock from the list detailed below.
+  - To remove a stock from a watchlist I can click the same button and deselect the watchlist, and this will remove it from the watchlist.
+    - Removing a stock from a watchlist does not require a confirmation dialogue and based entirely on the state of the checkbox next to each watchlist.
 
 ### Deleting Watchlists
 
 - As a logged in user, I can delete my lists on my dashboard page.
-  - To delete a watchlist, I can click on the three dot menu icon on the watchlist I want to delete. This will open a dropdown menu with 3 options. One of the options is to delete the watchlist.
+  - To delete a watchlist, I can click on the three dot menu icon on the watchlist I want to delete. This will open a drop-down menu with 3 options. One of the options is to delete the watchlist.
   - When I click on the delete option, a modal opens and asks for confirmation on the deletion of the list. You can only delete one list at a time.
 
 ## Dashboard & Portfolio
@@ -114,7 +117,7 @@
 - As a logged in user I can search using the search bar at the top of the screen.
   - When I use the search bar it will hit an API request to give me the details of the stock I requested.
   - BONUS: When I use the search bar it auto populates with stocks that exist with the letters used (starting after 2 characters).
-    - Eg. I type AAP it will show me AAPL in a drop down menu and I can click that.
+    - Eg. I type "AAP" it will show me "AAPL" in a drop down menu and I can click that.
 
 ## Asset Stock Details
 
