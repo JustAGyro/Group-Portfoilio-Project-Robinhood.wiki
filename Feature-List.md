@@ -20,14 +20,14 @@ Robinhood, is website for retail investors. It aims to make investing in the sto
 ## 3. Asset/Stock Details
 
 - Logged in users can view a stock summary
-  -Company name, price, daily movement, after-hours, chart
-  -Chart has options for time periods
+  - Company name, price, daily movement, after-hours, chart
+  - Chart has options for time periods
 - Logged in users can view an about section for the stock
-  -Description, CEO, # Employees, HQ Location, Founded Date
+  - Description, CEO, # Employees, HQ Location, Founded Date
 - Logged in users can see key statistics
-  -Same 10 stats for each stock (Market cap, PE Ratio, Div Yield, Avg Vol, High Td, Low Td, Open Pr, Vol, 52 WH, 52 WL)
+  - Same 10 stats for each stock (Market cap, PE Ratio, Div Yield, Avg Vol, High Td, Low Td, Open Pr, Vol, 52 WH, 52 WL)
 - Logged in users can see related lists
-  -Lists that contain this stock appear
+  - Lists that contain this stock appear
 - Logged in users can see news related to the company
 
 ## 4. Watchlists
