@@ -1,1 +1,2 @@
-![schema_robinHood](https://github.com/JustAGyro/Group-Portfoilio-Project-Robinhood/assets/110444245/a24da043-6033-4d48-a542-f1d5a581b1e8)
+
+![schema](https://github.com/JustAGyro/Group-Portfoilio-Project-Robinhood/assets/110444245/444f4f36-758b-4c2c-94e4-e2118362d1f3)
